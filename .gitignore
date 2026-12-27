@@ -48,3 +48,4 @@ android/.idea/
 android/captures/
 *.apk
 *.aab
+node_modules/
